@@ -5,7 +5,7 @@ import { connect } from 'react-redux'
 
 import ConversationHeader from '../../components/ConversationHeader'
 import ConversationThread from '../../components/ConversationThread'
-import MessageInput from '../../components/MessageInput'
+import InputViewContainer from '../InputViewContainer'
 import MessageRecipients from '../../components/MessageRecipients'
 import RecipientsListContainer from '..//RecipientsListContainer'
 import * as ConversationActions from '../../actions/conversations'
@@ -49,7 +49,7 @@ class ConversationThreadContainer extends Component {
             onReceiveMessage={actions.receiveMessage}
             onReadMessage={actions.readMessage}
             onStartTyping={actions.startTyping} />
-          <MessageInput />
+          <InputViewContainer />
       </div>
     )
   }
